@@ -10,6 +10,6 @@ Puzzle inputs aren't included due to copyright. [aoc_lube](https://pypi.org/proj
 | -    | -     |
 | 2026 | 0/?   |
 | 2025 | 24/24 |
-| 2024 | 8/50  |
+| 2024 | 10/50  |
 
 ![Meme: The Night Before AoC](misc/the_night_before.jpg)
