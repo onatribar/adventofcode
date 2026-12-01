@@ -8,7 +8,7 @@ Puzzle inputs aren't included due to copyright. [aoc_lube](https://pypi.org/proj
 
 | Year | ⭐    |
 | -    | -     |
-| 2026 | 0/?   |
+| 2026 | 2/?   |
 | 2025 | 24/24 |
 | 2024 | 10/50  |
 
